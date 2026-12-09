@@ -1,0 +1,13 @@
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="dtsGrad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#2563EB"/>
+          <stop offset="100%" stop-color="#4F46E5"/>
+        </linearGradient>
+      </defs>
+      <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#dtsGrad)"/>
+      <path d="M24 10L14 14.5V22C14 28.6 18.2 34.7 24 36.5C29.8 34.7 34 28.6 34 22V14.5L24 10Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M20 23.2L22.8 26L28.5 20" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="56" y="23" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="17">DentAssure</text>
+      <text x="56" y="38" fill="#94A3B8" font-family="Arial, sans-serif" font-weight="600" font-size="10" letter-spacing="1.2">TALENT SOLUTIONS</text>
+    </svg>
